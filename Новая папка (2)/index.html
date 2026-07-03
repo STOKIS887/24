@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>МИНВОДЫЛИФТ | Официальный сайт</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Анимация опускающегося лифта -->
+    <div class="elevator-animation">
+        <div class="elevator-shaft">
+            <div class="elevator-cabin"></div>
+        </div>
+    </div>
+
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="container header-flex">
+            <div class="logo">МИНВОДЫ<span>ЛИФТ</span></div>
+            <nav class="nav">
+                <a href="#about">О нас</a>
+                <a href="#services">Услуги</a>
+                <a href="#" id="contactsBtn" class="nav-contacts">Контакты</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Модальное окно контактов и реквизитов -->
+    <div id="contactsModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            
+            <h2 class="modal-title">Контакты и реквизиты</h2>
+            
+            <!-- Блок с контактами и ФИО -->
+            <div class="modal-people">
+                <div class="person-card">
+                    <strong>Иванов Сергей Николаевич</strong>
+                    <span class="position">Генеральный директор</span>
+                    <span class="phone">+7 (928) 333-44-55</span>
+                </div>
+                <div class="person-card">
+                    <strong>Petrova Елена Владимировна</strong>
+                    <span class="position">Главный инженер</span>
+                    <span class="phone">+7 (928) 555-77-88</span>
+                </div>
+            </div>
+
+            <hr class="modal-divider">
+
+            <!-- Блок с официальной информацией -->
+            <div class="modal-info-grid">
+                <div class="info-section">
+                    <h3>Общие сведения</h3>
+                    <p><strong>ОПФ:</strong> Общество с ограниченной ответственностью</p>
+                    <p><strong>Дата регистрации:</strong> 9 ноября 2010 года</p>
+                    <p><strong>Адрес:</strong> 357212, Ставропольский край, Минераловодский район, г. Минеральные Воды, ул. 50 Лет Октября, д. 67, кв. 510</p>
+                    <p><strong>Уставный капитал:</strong> 92 500 руб.</p>
+                    <p><strong>Вид деятельности:</strong> Производство прочих строительно-монтажных работ (43.29) + еще 4 вида</p>
+                    <p><strong>Налоговый режим:</strong> УСН</p>
+                </div>
+
+                <div class="info-section">
+                    <h3>Коды организации</h3>
+                    <p><strong>ОГРН:</strong> 1102649001410</p>
+                    <p><strong>ИНН:</strong> 2630045519</p>
+                    <p><strong>КПП:</strong> 263001001</p>
+                    <p><strong>ОКПО:</strong> 66278174</p>
+                    <small class="text-muted">Коды статистики от Росстата и сведения о регистрации</small>
+                </div>
+            </div>
+
+            <div class="modal-finance">
+                <h3>Финансовая отчетность и налоги (2025)</h3>
+                <div class="finance-grid">
+                    <div class="fin-item">Выручка: <span>68,4 млн руб. (+7%)</span></div>
+                    <div class="fin-item">Чистая прибыль: <span>9,7 млн руб. (-32%)</span></div>
+                    <div class="fin-item">Активы: <span>56,1 млн руб. (+21%)</span></div>
+                    <div class="fin-item">Собственный капитал: <span>55 млн руб. (+22%)</span></div>
+                    <div class="fin-item">Основные средства: <span>19,9 млн руб. (+28%)</span></div>
+                </div>
+                <div class="taxes-box">
+                    <p><strong>Уплачены налоги:</strong> 577,6 тыс. руб. (-75%)</p>
+                    <p><strong>Страховые взносы:</strong> 8,1 млн руб. (+38%)</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Главный экран -->
+    <section class="hero">
+        <div class="container">
+            <h1 class="hero-title">Проектирование и обслуживание лифтовых систем</h1>
+            <p class="hero-subtitle">Надежные технологические решения для современной городской архитектуры. Безопасность в каждом движении от МИНВОДЫЛИФТ.</p>
+            <a href="#services" class="btn">Узнать больше</a>
+        </div>
+    </section>
+
+    <!-- Секция "О компании" -->
+    <section id="about" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">О предприятии</h2>
+            <p class="section-text">
+                Мы занимаемся полным циклом пусконаладочных работ, модернизации и регулярного технического обслуживания лифтового оборудования. Наша цель — обеспечить бесперебойную и безопасную вертикальную логистику для жилых и коммерческих объектов.
+            </p>
+        </div>
+    </section>
+
+    <!-- Секция "Услуги" -->
+    <section id="services" class="section">
+        <div class="container">
+            <h2 class="section-title">Наши направления</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>Монтаж</h3>
+                    <p>Установка лифтов любой сложности от ведущих мировых и отечественных производителей.</p>
+                </div>
+                <div class="card">
+                    <h3>Обслуживание</h3>
+                    <p>Регулярный технический осмотр, быстрая диагностика и замена компонентов.</p>
+                </div>
+                <div class="card">
+                    <h3>Модернизация</h3>
+                    <p>Обновление старых лифтовых кабин, замена электроники на энергоэффективные системы.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Подвал -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 МИНВОДЫЛИФТ. Все права защищены.</p>
+            <p>Официальная открытая информация о предприятии.</p>
+        </div>
+    </footer>
+
+    <script>
+        const modal = document.getElementById("contactsModal");
+        const btn = document.getElementById("contactsBtn");
+        const span = document.getElementsByClassName("close-modal")[0];
+
+        btn.onclick = function(e) {
+            e.preventDefault();
+            modal.style.display = "block";
+            document.body.style.overflow = "hidden"; 
+        }
+
+        span.onclick = function() {
+            modal.style.display = "none";
+            document.body.style.overflow = "auto";
+        }
+
+        window.onclick = function(event) {
+            if (event.target == modal) {
+                modal.style.display = "none";
+                document.body.style.overflow = "auto";
+            }
+        }
+    </script>
+</body>
+</html>
